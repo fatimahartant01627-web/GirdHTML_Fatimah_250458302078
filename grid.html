@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasheed Vibes</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+        color: #e0e0e0;
+        margin: 0;
+        padding: 0;
+      }
+
+      h1 {
+        text-align: center;
+        color: #9cd0ff;
+        margin-top: 40px;
+        letter-spacing: 1px;
+      }
+
+      h3 {
+        color: #aad7ff;
+        margin-bottom: 10px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        align-items: center;
+        justify-items: center;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 40px;
+        margin: 30px auto;
+        border-radius: 20px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+        max-width: 1100px;
+        backdrop-filter: blur(8px);
+      }
+
+      .grid-item img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .grid-item img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
+      }
+
+      video {
+        width: 100%;
+        max-width: 350px;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+      }
+
+      p {
+        text-align: justify;
+        line-height: 1.6;
+        color: #d1d1d1;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #9cd0ff;
+        font-size: 14px;
+        background: rgba(255, 255, 255, 0.05);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Nasheed Vibes</h1>
+
+    <section class="grid-container">
+      <div class="grid-item">
+        <img
+          src="https://i.pinimg.com/736x/78/bd/72/78bd72b0e2d1a363098235e880fc6959.jpg"
+          alt="white rose"
+        />
+      </div>
+      <div class="grid-item">
+        <video controls>
+          <source src="/videoplayback.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="grid-item">
+        <h3>Calm Zone</h3>
+        <p>
+          Zona nyaman adalah ruang aman psikologis di mana Anda merasa
+          terkendali dan bebas dari kecemasan...
+        </p>
+      </div>
+    </section>
+
+    <section class="grid-container">
+      <div class="grid-item">
+        <video controls>
+          <source src="/videoplayback.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="grid-item">
+        <h3>Peaceful Flow</h3>
+        <p>
+          Berada dalam kondisi tenang membantu menstabilkan pikiran dan fokus
+          pada hal-hal yang penting...
+        </p>
+      </div>
+      <div class="grid-item">
+        <img
+          src="https://i.pinimg.com/736x/78/bd/72/78bd72b0e2d1a363098235e880fc6959.jpg"
+          alt="white rose"
+        />
+      </div>
+    </section>
+
+    <section class="grid-container">
+      <div class="grid-item">
+        <h3>Mindful Moments</h3>
+        <p>
+          Melatih mindfulness membantu kita menghargai momen kecil dalam hidup
+          dan menjaga keseimbangan batin...
+        </p>
+      </div>
+      <div class="grid-item">
+        <img
+          src="https://i.pinimg.com/736x/78/bd/72/78bd72b0e2d1a363098235e880fc6959.jpg"
+          alt="white rose"
+        />
+      </div>
+      <div class="grid-item">
+        <video controls>
+          <source src="/videoplayback.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <footer>© 2025 Nasheed Vibes — calm your mind, lift your soul.</footer>
+  </body>
+</html>
